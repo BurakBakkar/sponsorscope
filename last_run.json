@@ -1,10 +1,11 @@
 {
-  "started_at": "2026-11-29T11:29:25+00:00",
-  "finished_at": "2026-11-29T14:43:32+00:00",
+  "started_at": "2026-11-30T12:56:26+00:00",
+  "finished_at": "2026-11-30T17:10:38+00:00",
   "sources": {
     "gb": {
-      "status": "unchanged",
-      "version": "https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv"
+      "status": "ok",
+      "version": "https://assets.publishing.service.gov.uk/media/6b0d3baec29db7468056c1fa/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-30.csv",
+      "rows": 140580
     },
     "nl": {
       "status": "unchanged",
@@ -37,7 +38,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 163,
+      "postings": 167,
       "outage": false,
       "errors": []
     },
@@ -46,7 +47,7 @@
       "ok": 56,
       "not_found": 0,
       "failed": 0,
-      "postings": 190,
+      "postings": 185,
       "outage": false,
       "errors": []
     },
@@ -55,7 +56,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3443,
+      "postings": 3423,
       "outage": false,
       "errors": []
     },
@@ -64,79 +65,79 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 9886,
+      "postings": 9646,
       "outage": false,
       "errors": []
     },
     "pinpoint": {
-      "boards": 571,
-      "ok": 571,
+      "boards": 580,
+      "ok": 580,
       "not_found": 0,
       "failed": 0,
-      "postings": 11867,
+      "postings": 11874,
       "outage": false,
       "errors": []
     },
     "personio": {
-      "boards": 1547,
+      "boards": 1546,
       "ok": 1545,
-      "not_found": 2,
+      "not_found": 1,
       "failed": 0,
-      "postings": 12277,
+      "postings": 12232,
       "outage": false,
       "errors": []
     },
     "workable": {
-      "boards": 1839,
-      "ok": 1838,
-      "not_found": 1,
+      "boards": 1840,
+      "ok": 1840,
+      "not_found": 0,
       "failed": 0,
-      "postings": 32978,
+      "postings": 33174,
       "outage": false,
       "errors": []
     },
     "rippling": {
-      "boards": 1967,
-      "ok": 1966,
-      "not_found": 1,
+      "boards": 1969,
+      "ok": 1957,
+      "not_found": 12,
       "failed": 0,
-      "postings": 15678,
+      "postings": 15664,
+      "outage": false,
+      "errors": []
+    },
+    "teamtailor": {
+      "boards": 2501,
+      "ok": 2497,
+      "not_found": 4,
+      "failed": 0,
+      "postings": 27096,
       "outage": false,
       "errors": []
     },
     "lever": {
       "boards": 2001,
-      "ok": 2000,
-      "not_found": 1,
+      "ok": 1942,
+      "not_found": 59,
       "failed": 0,
-      "postings": 57518,
-      "outage": false,
-      "errors": []
-    },
-    "teamtailor": {
-      "boards": 2498,
-      "ok": 2497,
-      "not_found": 1,
-      "failed": 0,
-      "postings": 27182,
+      "postings": 58056,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3436,
-      "ok": 3426,
+      "boards": 3435,
+      "ok": 3425,
       "not_found": 10,
       "failed": 0,
-      "postings": 57612,
+      "postings": 57532,
       "outage": false,
       "errors": []
     },
     "recruitee": {
-      "boards": 3123,
-      "ok": 3119,
+      "boards": 3155,
+      "ok": 3151,
       "not_found": 2,
       "failed": 2,
-      "postings": 42397,
+      "postings": 42605,
       "outage": false,
       "errors": [
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -144,45 +145,45 @@
       ]
     },
     "breezy": {
-      "boards": 3857,
-      "ok": 3852,
+      "boards": 3865,
+      "ok": 3860,
       "not_found": 5,
       "failed": 0,
-      "postings": 38021,
+      "postings": 37996,
       "outage": false,
       "errors": []
     },
     "greenhouse": {
-      "boards": 5815,
-      "ok": 5804,
-      "not_found": 11,
+      "boards": 5819,
+      "ok": 5800,
+      "not_found": 19,
       "failed": 0,
-      "postings": 137473,
+      "postings": 137267,
       "outage": false,
       "errors": []
     },
     "smartrecruiters": {
-      "boards": 2587,
-      "ok": 2587,
+      "boards": 2649,
+      "ok": 2649,
       "not_found": 0,
       "failed": 0,
-      "postings": 115511,
+      "postings": 114922,
       "outage": false,
       "errors": []
     },
     "workday": {
-      "boards": 3427,
-      "ok": 3419,
+      "boards": 3426,
+      "ok": 3324,
       "not_found": 1,
-      "failed": 7,
-      "postings": 639740,
+      "failed": 101,
+      "postings": 610346,
       "outage": false,
       "errors": [
         "symrise.wd103.myworkdayjobs.com/external_idf: HTTPStatusError: Client error '403 Forbidden' for url 'https://symrise.wd103.myworkdayjobs.com/wday/cxs/symrise/external_idf/jobs'\nFor more information ch",
         "grab.wd3.myworkdayjobs.com/careers: HTTPStatusError: Client error '401 Unauthorized' for url 'https://grab.wd3.myworkdayjobs.com/wday/cxs/grab/careers/jobs'\nFor more information check: https://develop",
+        "alsglobal.wd103.myworkdayjobs.com/external: HTTPStatusError: Client error '403 Forbidden' for url 'https://alsglobal.wd103.myworkdayjobs.com/wday/cxs/alsglobal/external/job/Campinas-Brazil/Assistente-",
         "23andme.wd5.myworkdayjobs.com/23: HTTPStatusError: Client error '403 Forbidden' for url 'https://23andme.wd5.myworkdayjobs.com/wday/cxs/23andme/23/jobs'\nFor more information check: https://developer.m",
-        "viterra.wd3.myworkdayjobs.com/external-can: HTTPStatusError: Client error '403 Forbidden' for url 'https://viterra.wd3.myworkdayjobs.com/wday/cxs/viterra/external-can/jobs'\nFor more information check:",
-        "mii.wd5.myworkdayjobs.com/mitekhotjobs: HTTPStatusError: Client error '401 Unauthorized' for url 'https://mii.wd5.myworkdayjobs.com/wday/cxs/mii/mitekhotjobs/jobs'\nFor more information check: https://"
+        "viterra.wd3.myworkdayjobs.com/external-can: HTTPStatusError: Client error '403 Forbidden' for url 'https://viterra.wd3.myworkdayjobs.com/wday/cxs/viterra/external-can/jobs'\nFor more information check:"
       ]
     }
   }
