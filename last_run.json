@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-10T17:42:58+00:00",
-  "finished_at": "2026-12-10T19:23:29+00:00",
+  "started_at": "2026-12-11T19:00:24+00:00",
+  "finished_at": "2026-12-11T20:42:44+00:00",
   "sources": {
     "gb": {
       "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b1a9b1c03ce23c9c0f8b36d/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-10.csv",
-      "rows": 140668
+      "version": "https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv",
+      "rows": 140654
     },
     "nl": {
       "status": "unchanged",
       "version": "1 December 2026"
     },
     "dk": {
-      "status": "unchanged",
-      "version": "21-10-2026"
+      "status": "failed",
+      "error": "ConnectTimeout: "
     },
     "fi": {
       "status": "blocked",
@@ -38,7 +38,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 204,
+      "postings": 207,
       "outage": false,
       "errors": []
     },
@@ -59,7 +59,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3320,
+      "postings": 3329,
       "outage": false,
       "errors": []
     },
@@ -68,7 +68,7 @@
       "ok": 582,
       "not_found": 0,
       "failed": 0,
-      "postings": 11666,
+      "postings": 11635,
       "outage": false,
       "errors": []
     },
@@ -77,34 +77,43 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 10171,
+      "postings": 10162,
       "outage": false,
       "errors": []
     },
     "personio": {
-      "boards": 1655,
+      "boards": 1654,
       "ok": 1654,
-      "not_found": 1,
+      "not_found": 0,
       "failed": 0,
-      "postings": 13215,
+      "postings": 13221,
       "outage": false,
       "errors": []
     },
     "workable": {
       "boards": 1842,
-      "ok": 1842,
-      "not_found": 0,
+      "ok": 1841,
+      "not_found": 1,
       "failed": 0,
-      "postings": 34026,
+      "postings": 34412,
       "outage": false,
       "errors": []
     },
     "rippling": {
-      "boards": 1980,
-      "ok": 1979,
+      "boards": 1979,
+      "ok": 1978,
       "not_found": 1,
       "failed": 0,
-      "postings": 15799,
+      "postings": 15770,
+      "outage": false,
+      "errors": []
+    },
+    "lever": {
+      "boards": 1922,
+      "ok": 1916,
+      "not_found": 6,
+      "failed": 0,
+      "postings": 56523,
       "outage": false,
       "errors": []
     },
@@ -113,58 +122,49 @@
       "ok": 2500,
       "not_found": 0,
       "failed": 0,
-      "postings": 27053,
-      "outage": false,
-      "errors": []
-    },
-    "lever": {
-      "boards": 1924,
-      "ok": 1920,
-      "not_found": 4,
-      "failed": 0,
-      "postings": 57354,
+      "postings": 27094,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3562,
-      "ok": 3549,
-      "not_found": 13,
+      "boards": 3560,
+      "ok": 3546,
+      "not_found": 14,
       "failed": 0,
-      "postings": 58052,
+      "postings": 58006,
       "outage": false,
       "errors": []
     },
     "recruitee": {
       "boards": 3335,
       "ok": 3326,
-      "not_found": 2,
-      "failed": 7,
-      "postings": 44801,
+      "not_found": 3,
+      "failed": 6,
+      "postings": 45022,
       "outage": false,
       "errors": [
-        "cloudbilling: HTTPStatusError: Client error '403 Forbidden' for url 'https://cloudbilling.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu",
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "bkdops: HTTPStatusError: Client error '403 Forbidden' for url 'https://bkdops.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "bbkampfsport: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
         "perspectief: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
     "breezy": {
-      "boards": 3842,
-      "ok": 3823,
-      "not_found": 19,
+      "boards": 3834,
+      "ok": 3820,
+      "not_found": 14,
       "failed": 0,
-      "postings": 35469,
+      "postings": 35235,
       "outage": false,
       "errors": []
     },
     "greenhouse": {
-      "boards": 5835,
-      "ok": 5817,
-      "not_found": 18,
+      "boards": 5825,
+      "ok": 5813,
+      "not_found": 12,
       "failed": 0,
-      "postings": 136770,
+      "postings": 136633,
       "outage": false,
       "errors": []
     },
@@ -173,23 +173,23 @@
       "ok": 2765,
       "not_found": 0,
       "failed": 0,
-      "postings": 116445,
+      "postings": 116580,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3467,
-      "ok": 690,
-      "not_found": 2,
-      "failed": 2775,
-      "postings": 65352,
+      "ok": 759,
+      "not_found": 4,
+      "failed": 2704,
+      "postings": 64216,
       "outage": true,
       "errors": [
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Sunnyvale-CA/Senio",
         "cambiahealth.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs'\nFor more",
         "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m",
-        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
-        "breakthrought1d.wd115.myworkdayjobs.com/breakthrought1d: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://breakthrought1d.wd115.myworkdayjobs.com/wday/cxs/breakthrought1d/breakth"
+        "schoolsfirstfcu.wd115.myworkdayjobs.com/careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schoolsfirstfcu.wd115.myworkdayjobs.com/wday/cxs/schoolsfirstfcu/careers/jobs'\nF",
+        "schreiberfoods.wd115.myworkdayjobs.com/schreiber_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schreiberfoods.wd115.myworkdayjobs.com/wday/cxs/schreiberfoods/schreibe",
+        "scripps.wd115.myworkdayjobs.com/scripps_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://scripps.wd115.myworkdayjobs.com/wday/cxs/scripps/scripps_careers/jobs'\nFor more "
       ]
     }
   }
