@@ -1,10 +1,11 @@
 {
-  "started_at": "2026-12-13T17:00:24+00:00",
-  "finished_at": "2026-12-13T18:41:41+00:00",
+  "started_at": "2026-12-14T18:31:45+00:00",
+  "finished_at": "2026-12-14T20:52:31+00:00",
   "sources": {
     "gb": {
-      "status": "unchanged",
-      "version": "https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv"
+      "status": "ok",
+      "version": "https://assets.publishing.service.gov.uk/media/6b1fb326aa474bcabefc4711/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-14.csv",
+      "rows": 140584
     },
     "nl": {
       "status": "unchanged",
@@ -37,20 +38,21 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 198,
+      "postings": 206,
       "outage": false,
       "errors": []
     },
     "rss": {
       "boards": 56,
-      "ok": 54,
+      "ok": 53,
       "not_found": 0,
-      "failed": 2,
-      "postings": 170,
+      "failed": 3,
+      "postings": 159,
       "outage": false,
       "errors": [
+        "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
         "jobs.lshtm.ac.uk/rss/rss.aspx: HTTPStatusError: Client error '403 Forbidden' for url 'https://jobs.lshtm.ac.uk/rss/rss.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
-        "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0"
+        "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
       ]
     },
     "successfactors": {
@@ -58,7 +60,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3291,
+      "postings": 3302,
       "outage": false,
       "errors": []
     },
@@ -67,103 +69,103 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 10102,
+      "postings": 10006,
       "outage": false,
       "errors": []
     },
     "pinpoint": {
       "boards": 582,
-      "ok": 579,
-      "not_found": 3,
+      "ok": 577,
+      "not_found": 5,
       "failed": 0,
-      "postings": 11564,
+      "postings": 11605,
       "outage": false,
       "errors": []
     },
     "personio": {
       "boards": 1654,
-      "ok": 1653,
-      "not_found": 1,
+      "ok": 1652,
+      "not_found": 2,
       "failed": 0,
-      "postings": 13206,
+      "postings": 13156,
       "outage": false,
       "errors": []
     },
     "workable": {
-      "boards": 1842,
+      "boards": 1841,
       "ok": 1841,
-      "not_found": 1,
+      "not_found": 0,
       "failed": 0,
-      "postings": 33822,
+      "postings": 33665,
       "outage": false,
       "errors": []
     },
     "rippling": {
-      "boards": 1979,
-      "ok": 1978,
-      "not_found": 1,
+      "boards": 1987,
+      "ok": 1987,
+      "not_found": 0,
       "failed": 0,
-      "postings": 15755,
-      "outage": false,
-      "errors": []
-    },
-    "lever": {
-      "boards": 1920,
-      "ok": 1916,
-      "not_found": 4,
-      "failed": 0,
-      "postings": 55548,
+      "postings": 15789,
       "outage": false,
       "errors": []
     },
     "teamtailor": {
-      "boards": 2500,
-      "ok": 2499,
+      "boards": 2515,
+      "ok": 2514,
       "not_found": 1,
       "failed": 0,
-      "postings": 27022,
+      "postings": 27217,
+      "outage": false,
+      "errors": []
+    },
+    "lever": {
+      "boards": 1917,
+      "ok": 1916,
+      "not_found": 1,
+      "failed": 0,
+      "postings": 56342,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3549,
+      "boards": 3548,
       "ok": 3543,
-      "not_found": 6,
+      "not_found": 5,
       "failed": 0,
-      "postings": 58065,
-      "outage": false,
-      "errors": []
-    },
-    "breezy": {
-      "boards": 3823,
-      "ok": 3816,
-      "not_found": 7,
-      "failed": 0,
-      "postings": 35316,
+      "postings": 57785,
       "outage": false,
       "errors": []
     },
     "recruitee": {
       "boards": 3333,
-      "ok": 3326,
+      "ok": 3324,
       "not_found": 1,
-      "failed": 6,
-      "postings": 44976,
+      "failed": 8,
+      "postings": 44776,
       "outage": false,
       "errors": [
-        "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "bkdops: HTTPStatusError: Client error '403 Forbidden' for url 'https://bkdops.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
-        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
+        "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "sportschuledefcon: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
-    "greenhouse": {
-      "boards": 5817,
-      "ok": 5806,
-      "not_found": 11,
+    "breezy": {
+      "boards": 3821,
+      "ok": 3816,
+      "not_found": 5,
       "failed": 0,
-      "postings": 136693,
+      "postings": 34964,
+      "outage": false,
+      "errors": []
+    },
+    "greenhouse": {
+      "boards": 5815,
+      "ok": 5806,
+      "not_found": 9,
+      "failed": 0,
+      "postings": 136051,
       "outage": false,
       "errors": []
     },
@@ -172,23 +174,23 @@
       "ok": 2765,
       "not_found": 0,
       "failed": 0,
-      "postings": 116433,
+      "postings": 116079,
       "outage": false,
       "errors": []
     },
     "workday": {
-      "boards": 3467,
-      "ok": 678,
-      "not_found": 5,
-      "failed": 2784,
-      "postings": 69654,
+      "boards": 3516,
+      "ok": 1087,
+      "not_found": 38,
+      "failed": 2391,
+      "postings": 71091,
       "outage": true,
       "errors": [
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Borregas-Ave/Manag",
-        "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m",
-        "donaldson.wd115.myworkdayjobs.com/donaldsoncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://donaldson.wd115.myworkdayjobs.com/wday/cxs/donaldson/donaldsoncareers/jobs'\nF",
-        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
-        "openlane.wd115.myworkdayjobs.com/openlane_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openlane_careers/jobs'\nFor "
+        "enhsa.wd115.myworkdayjobs.com/duet1: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://enhsa.wd115.myworkdayjobs.com/wday/cxs/enhsa/duet1/jobs'\nFor more information check: https:/",
+        "schreiberfoods.wd115.myworkdayjobs.com/schreiber_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schreiberfoods.wd115.myworkdayjobs.com/wday/cxs/schreiberfoods/schreibe",
+        "minnstate.wd115.myworkdayjobs.com/minnesota_state_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://minnstate.wd115.myworkdayjobs.com/wday/cxs/minnstate/minnesota_state_c",
+        "bamfhealth.wd115.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bamfhealth.wd115.myworkdayjobs.com/wday/cxs/bamfhealth/external/jobs'\nFor more infor",
+        "procasemanagement.wd115.myworkdayjobs.com/pcm: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://procasemanagement.wd115.myworkdayjobs.com/wday/cxs/procasemanagement/pcm/jobs'\nFor"
       ]
     }
   }
