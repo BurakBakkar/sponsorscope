@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-15T22:38:36+00:00",
-  "finished_at": "2026-12-16T00:24:51+00:00",
+  "started_at": "2026-12-16T13:57:57+00:00",
+  "finished_at": "2026-12-16T15:12:04+00:00",
   "sources": {
     "gb": {
       "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b20ff46b6e89f8fa432d1ea/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-15.csv",
-      "rows": 140578
+      "version": "https://assets.publishing.service.gov.uk/media/6b22536279d576f302ed2728/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-16.csv",
+      "rows": 140577
     },
     "nl": {
       "status": "unchanged",
       "version": "1 December 2026"
     },
     "dk": {
-      "status": "failed",
-      "error": "ConnectTimeout: "
+      "status": "unchanged",
+      "version": "21-10-2026"
     },
     "fi": {
       "status": "blocked",
@@ -38,7 +38,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 220,
+      "postings": 230,
       "outage": false,
       "errors": []
     },
@@ -50,8 +50,8 @@
       "postings": 158,
       "outage": false,
       "errors": [
-        "jobs.lshtm.ac.uk/rss/rss.aspx: HTTPStatusError: Client error '403 Forbidden' for url 'https://jobs.lshtm.ac.uk/rss/rss.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
         "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
+        "jobs.lshtm.ac.uk/rss/rss.aspx: HTTPStatusError: Client error '403 Forbidden' for url 'https://jobs.lshtm.ac.uk/rss/rss.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
         "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
       ]
     },
@@ -60,16 +60,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3299,
-      "outage": false,
-      "errors": []
-    },
-    "pinpoint": {
-      "boards": 580,
-      "ok": 577,
-      "not_found": 3,
-      "failed": 0,
-      "postings": 11520,
+      "postings": 3344,
       "outage": false,
       "errors": []
     },
@@ -78,16 +69,25 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 10013,
+      "postings": 10037,
+      "outage": false,
+      "errors": []
+    },
+    "pinpoint": {
+      "boards": 579,
+      "ok": 577,
+      "not_found": 2,
+      "failed": 0,
+      "postings": 11501,
       "outage": false,
       "errors": []
     },
     "personio": {
-      "boards": 1654,
+      "boards": 1653,
       "ok": 1649,
-      "not_found": 5,
+      "not_found": 4,
       "failed": 0,
-      "postings": 13145,
+      "postings": 13194,
       "outage": false,
       "errors": []
     },
@@ -96,16 +96,7 @@
       "ok": 1841,
       "not_found": 0,
       "failed": 0,
-      "postings": 33688,
-      "outage": false,
-      "errors": []
-    },
-    "lever": {
-      "boards": 1917,
-      "ok": 1915,
-      "not_found": 2,
-      "failed": 0,
-      "postings": 55553,
+      "postings": 32236,
       "outage": false,
       "errors": []
     },
@@ -114,58 +105,65 @@
       "ok": 1987,
       "not_found": 0,
       "failed": 0,
-      "postings": 15798,
+      "postings": 15808,
       "outage": false,
       "errors": []
     },
     "teamtailor": {
-      "boards": 2515,
+      "boards": 2514,
       "ok": 2514,
-      "not_found": 1,
+      "not_found": 0,
       "failed": 0,
-      "postings": 27191,
+      "postings": 27297,
+      "outage": false,
+      "errors": []
+    },
+    "lever": {
+      "boards": 1917,
+      "ok": 1914,
+      "not_found": 3,
+      "failed": 0,
+      "postings": 55986,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3546,
-      "ok": 3540,
-      "not_found": 6,
+      "boards": 3545,
+      "ok": 3537,
+      "not_found": 8,
       "failed": 0,
-      "postings": 57503,
+      "postings": 57277,
+      "outage": false,
+      "errors": []
+    },
+    "breezy": {
+      "boards": 3817,
+      "ok": 3812,
+      "not_found": 5,
+      "failed": 0,
+      "postings": 34860,
       "outage": false,
       "errors": []
     },
     "recruitee": {
       "boards": 3333,
-      "ok": 3325,
-      "not_found": 1,
-      "failed": 7,
-      "postings": 44756,
+      "ok": 3328,
+      "not_found": 2,
+      "failed": 3,
+      "postings": 44818,
       "outage": false,
       "errors": [
-        "bkdops: HTTPStatusError: Client error '403 Forbidden' for url 'https://bkdops.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "perspectief: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
-    "breezy": {
-      "boards": 3819,
-      "ok": 3814,
-      "not_found": 5,
-      "failed": 0,
-      "postings": 34725,
-      "outage": false,
-      "errors": []
-    },
     "greenhouse": {
-      "boards": 5814,
-      "ok": 5801,
-      "not_found": 13,
+      "boards": 5808,
+      "ok": 5800,
+      "not_found": 8,
       "failed": 0,
-      "postings": 135854,
+      "postings": 135798,
       "outage": false,
       "errors": []
     },
@@ -174,23 +172,23 @@
       "ok": 2763,
       "not_found": 2,
       "failed": 0,
-      "postings": 116022,
+      "postings": 115760,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3516,
-      "ok": 637,
-      "not_found": 19,
-      "failed": 2860,
-      "postings": 63686,
+      "ok": 762,
+      "not_found": 20,
+      "failed": 2734,
+      "postings": 68530,
       "outage": true,
       "errors": [
-        "resourceinnovations.wd504.myworkdayjobs.com/ri: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resourceinnovations.wd504.myworkdayjobs.com/wday/cxs/resourceinnovations/ri/jobs'",
         "cambiahealth.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs'\nFor more",
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Sunnyvale-CA/Staff",
         "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
-        "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m"
+        "schoolsfirstfcu.wd115.myworkdayjobs.com/careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schoolsfirstfcu.wd115.myworkdayjobs.com/wday/cxs/schoolsfirstfcu/careers/jobs'\nF",
+        "schreiberfoods.wd115.myworkdayjobs.com/schreiber_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schreiberfoods.wd115.myworkdayjobs.com/wday/cxs/schreiberfoods/schreibe",
+        "perkinscoie.wd115.myworkdayjobs.com/perkinscoieexternal: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://perkinscoie.wd115.myworkdayjobs.com/wday/cxs/perkinscoie/perkinscoieexte"
       ]
     }
   }
