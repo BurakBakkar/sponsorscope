@@ -1,11 +1,10 @@
 {
-  "started_at": "2026-12-19T08:53:32+00:00",
-  "finished_at": "2026-12-19T10:40:02+00:00",
+  "started_at": "2026-12-20T08:59:51+00:00",
+  "finished_at": "2026-12-20T10:29:48+00:00",
   "sources": {
     "gb": {
-      "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv",
-      "rows": 140606
+      "status": "unchanged",
+      "version": "https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv"
     },
     "nl": {
       "status": "unchanged",
@@ -38,7 +37,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 265,
+      "postings": 264,
       "outage": false,
       "errors": []
     },
@@ -47,11 +46,11 @@
       "ok": 53,
       "not_found": 0,
       "failed": 3,
-      "postings": 180,
+      "postings": 179,
       "outage": false,
       "errors": [
-        "jobs.lshtm.ac.uk/rss/rss.aspx: HTTPStatusError: Client error '403 Forbidden' for url 'https://jobs.lshtm.ac.uk/rss/rss.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
         "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
+        "jobs.lshtm.ac.uk/rss/rss.aspx: HTTPStatusError: Client error '403 Forbidden' for url 'https://jobs.lshtm.ac.uk/rss/rss.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
         "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
       ]
     },
@@ -60,46 +59,34 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3426,
-      "outage": false,
-      "errors": []
-    },
-    "pinpoint": {
-      "boards": 577,
-      "ok": 576,
-      "not_found": 1,
-      "failed": 0,
-      "postings": 11496,
+      "postings": 3411,
       "outage": false,
       "errors": []
     },
     "oracle": {
       "boards": 16,
-      "ok": 14,
+      "ok": 16,
       "not_found": 0,
-      "failed": 2,
-      "postings": 10174,
-      "outage": false,
-      "errors": [
-        "fa-etsl-saasfaprod1.fa.ocs.oraclecloud.com/CX_1: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-etsl-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruit",
-        "ekgn.fa.us6.oraclecloud.com/CX_2001: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://ekgn.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyDa"
-      ]
-    },
-    "personio": {
-      "boards": 1649,
-      "ok": 1647,
-      "not_found": 2,
       "failed": 0,
-      "postings": 13150,
+      "postings": 10179,
       "outage": false,
       "errors": []
     },
-    "workable": {
-      "boards": 1841,
-      "ok": 1840,
+    "pinpoint": {
+      "boards": 576,
+      "ok": 576,
+      "not_found": 0,
+      "failed": 0,
+      "postings": 11483,
+      "outage": false,
+      "errors": []
+    },
+    "personio": {
+      "boards": 1648,
+      "ok": 1647,
       "not_found": 1,
       "failed": 0,
-      "postings": 32531,
+      "postings": 13150,
       "outage": false,
       "errors": []
     },
@@ -108,16 +95,7 @@
       "ok": 1986,
       "not_found": 1,
       "failed": 0,
-      "postings": 15726,
-      "outage": false,
-      "errors": []
-    },
-    "teamtailor": {
-      "boards": 2514,
-      "ok": 2511,
-      "not_found": 3,
-      "failed": 0,
-      "postings": 27370,
+      "postings": 15734,
       "outage": false,
       "errors": []
     },
@@ -126,25 +104,43 @@
       "ok": 1914,
       "not_found": 0,
       "failed": 0,
-      "postings": 55543,
+      "postings": 55412,
+      "outage": false,
+      "errors": []
+    },
+    "teamtailor": {
+      "boards": 2513,
+      "ok": 2504,
+      "not_found": 9,
+      "failed": 0,
+      "postings": 27323,
       "outage": false,
       "errors": []
     },
     "ashby": {
       "boards": 3537,
-      "ok": 3524,
-      "not_found": 13,
+      "ok": 3522,
+      "not_found": 15,
       "failed": 0,
-      "postings": 56853,
+      "postings": 56850,
+      "outage": false,
+      "errors": []
+    },
+    "breezy": {
+      "boards": 3807,
+      "ok": 3788,
+      "not_found": 19,
+      "failed": 0,
+      "postings": 34665,
       "outage": false,
       "errors": []
     },
     "recruitee": {
-      "boards": 3331,
-      "ok": 3316,
-      "not_found": 11,
+      "boards": 3330,
+      "ok": 3194,
+      "not_found": 132,
       "failed": 4,
-      "postings": 44545,
+      "postings": 44459,
       "outage": false,
       "errors": [
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -153,46 +149,52 @@
         "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
-    "breezy": {
-      "boards": 3812,
-      "ok": 3788,
-      "not_found": 24,
+    "greenhouse": {
+      "boards": 5799,
+      "ok": 5783,
+      "not_found": 16,
       "failed": 0,
-      "postings": 34690,
+      "postings": 135317,
       "outage": false,
       "errors": []
     },
-    "greenhouse": {
-      "boards": 5800,
-      "ok": 5789,
-      "not_found": 11,
-      "failed": 0,
-      "postings": 135407,
-      "outage": false,
-      "errors": []
+    "workable": {
+      "boards": 1841,
+      "ok": 675,
+      "not_found": 0,
+      "failed": 1166,
+      "postings": 18181,
+      "outage": true,
+      "errors": [
+        "arcsite: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/arcsite?details=true'\nFor more information check: https://developer.mozilla.or",
+        "portless: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/portless?details=true'\nFor more information check: https://developer.mozilla.",
+        "joindelta: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/joindelta?details=true'\nFor more information check: https://developer.mozill",
+        "vividfront: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/vividfront?details=true'\nFor more information check: https://developer.mozi",
+        "ardanis: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/ardanis?details=true'\nFor more information check: https://developer.mozilla.or"
+      ]
     },
     "smartrecruiters": {
-      "boards": 2763,
+      "boards": 2762,
       "ok": 2762,
-      "not_found": 1,
+      "not_found": 0,
       "failed": 0,
-      "postings": 115919,
+      "postings": 115867,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3516,
-      "ok": 642,
-      "not_found": 19,
-      "failed": 2855,
-      "postings": 67899,
+      "ok": 621,
+      "not_found": 17,
+      "failed": 2878,
+      "postings": 67671,
       "outage": true,
       "errors": [
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Sunnyvale-CA/Senio",
-        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/job/Greenville---Woodruff-",
-        "breakthrought1d.wd115.myworkdayjobs.com/breakthrought1d: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://breakthrought1d.wd115.myworkdayjobs.com/wday/cxs/breakthrought1d/breakth",
+        "jasperholdings.wd504.myworkdayjobs.com/dieselusa_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jasperholdings.wd504.myworkdayjobs.com/wday/cxs/jasperholdings/dieselus",
+        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/jobs'\nFor more informa",
         "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m",
-        "cotality.wd115.myworkdayjobs.com/global: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cotality.wd115.myworkdayjobs.com/wday/cxs/cotality/global/jobs'\nFor more information che"
+        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
+        "cambiahealth.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs'\nFor more"
       ]
     }
   }
