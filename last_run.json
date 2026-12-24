@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-23T09:33:57+00:00",
-  "finished_at": "2026-12-23T10:58:16+00:00",
+  "started_at": "2026-12-24T09:50:23+00:00",
+  "finished_at": "2026-12-24T11:15:47+00:00",
   "sources": {
     "gb": {
       "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b2b8d6dced9b24e634cd3d4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-23.csv",
-      "rows": 140568
+      "version": "https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv",
+      "rows": 140584
     },
     "nl": {
       "status": "unchanged",
@@ -38,7 +38,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 255,
+      "postings": 258,
       "outage": false,
       "errors": []
     },
@@ -47,7 +47,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3476,
+      "postings": 3496,
       "outage": false,
       "errors": []
     },
@@ -56,7 +56,7 @@
       "ok": 53,
       "not_found": 0,
       "failed": 3,
-      "postings": 181,
+      "postings": 185,
       "outage": false,
       "errors": [
         "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
@@ -69,25 +69,25 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 10080,
+      "postings": 9978,
       "outage": false,
       "errors": []
     },
     "pinpoint": {
       "boards": 582,
-      "ok": 582,
-      "not_found": 0,
+      "ok": 579,
+      "not_found": 3,
       "failed": 0,
-      "postings": 11467,
+      "postings": 11443,
       "outage": false,
       "errors": []
     },
     "personio": {
       "boards": 1650,
-      "ok": 1649,
-      "not_found": 1,
+      "ok": 1648,
+      "not_found": 2,
       "failed": 0,
-      "postings": 13105,
+      "postings": 13182,
       "outage": false,
       "errors": []
     },
@@ -96,82 +96,82 @@
       "ok": 1984,
       "not_found": 2,
       "failed": 0,
-      "postings": 15639,
+      "postings": 15689,
       "outage": false,
       "errors": []
     },
     "teamtailor": {
-      "boards": 2529,
+      "boards": 2528,
       "ok": 2526,
-      "not_found": 3,
+      "not_found": 2,
       "failed": 0,
-      "postings": 27729,
+      "postings": 27803,
       "outage": false,
       "errors": []
     },
     "lever": {
-      "boards": 1919,
-      "ok": 1906,
-      "not_found": 13,
+      "boards": 1909,
+      "ok": 1888,
+      "not_found": 21,
       "failed": 0,
-      "postings": 54925,
+      "postings": 54984,
       "outage": false,
       "errors": []
     },
     "ashby": {
       "boards": 3528,
-      "ok": 3523,
-      "not_found": 5,
+      "ok": 3521,
+      "not_found": 7,
       "failed": 0,
-      "postings": 56609,
+      "postings": 56633,
       "outage": false,
       "errors": []
     },
     "breezy": {
       "boards": 3793,
-      "ok": 3785,
-      "not_found": 8,
+      "ok": 3784,
+      "not_found": 9,
       "failed": 0,
-      "postings": 33450,
+      "postings": 33435,
       "outage": false,
       "errors": []
     },
     "recruitee": {
-      "boards": 3242,
-      "ok": 3232,
-      "not_found": 6,
+      "boards": 3241,
+      "ok": 3228,
+      "not_found": 9,
       "failed": 4,
-      "postings": 46352,
+      "postings": 46391,
       "outage": false,
       "errors": [
-        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
-        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
+        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
     "greenhouse": {
-      "boards": 5790,
-      "ok": 5767,
+      "boards": 5787,
+      "ok": 5764,
       "not_found": 23,
       "failed": 0,
-      "postings": 134423,
+      "postings": 134200,
       "outage": false,
       "errors": []
     },
     "workable": {
       "boards": 1844,
-      "ok": 735,
+      "ok": 550,
       "not_found": 0,
-      "failed": 1109,
-      "postings": 15548,
+      "failed": 1294,
+      "postings": 6871,
       "outage": true,
       "errors": [
-        "optimile: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/optimile?details=true'\nFor more information check: https://developer.mozilla.",
-        "american-canning: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/american-canning?details=true'\nFor more information check: https://de",
-        "impactual-llc: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/impactual-llc?details=true'\nFor more information check: https://develope",
-        "systems-engineering-solutions-corporation: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/systems-engineering-solutions-corporation?de",
-        "optimy-2: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/optimy-2?details=true'\nFor more information check: https://developer.mozilla."
+        "qcp-group: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/qcp-group?details=true'\nFor more information check: https://developer.mozill",
+        "lifelines-counseling-services: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/lifelines-counseling-services?details=true'\nFor more inf",
+        "abstract-developments: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/abstract-developments?details=true'\nFor more information check: ",
+        "waldo-photos: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/waldo-photos?details=true'\nFor more information check: https://developer.",
+        "blockovate: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/blockovate?details=true'\nFor more information check: https://developer.mozi"
       ]
     },
     "smartrecruiters": {
@@ -179,23 +179,23 @@
       "ok": 2817,
       "not_found": 0,
       "failed": 0,
-      "postings": 115316,
+      "postings": 114737,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3516,
-      "ok": 592,
-      "not_found": 8,
-      "failed": 2916,
-      "postings": 66498,
+      "ok": 665,
+      "not_found": 16,
+      "failed": 2835,
+      "postings": 67328,
       "outage": true,
       "errors": [
-        "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m",
         "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
         "cambiahealth.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs'\nFor more",
-        "resourceinnovations.wd504.myworkdayjobs.com/ri: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resourceinnovations.wd504.myworkdayjobs.com/wday/cxs/resourceinnovations/ri/jobs'",
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Remote-Germany/Sen"
+        "cotality.wd115.myworkdayjobs.com/global: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cotality.wd115.myworkdayjobs.com/wday/cxs/cotality/global/jobs'\nFor more information che",
+        "naic.wd115.myworkdayjobs.com/naic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://naic.wd115.myworkdayjobs.com/wday/cxs/naic/naic/jobs'\nFor more information check: https://deve",
+        "procasemanagement.wd115.myworkdayjobs.com/pcm: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://procasemanagement.wd115.myworkdayjobs.com/wday/cxs/procasemanagement/pcm/jobs'\nFor"
       ]
     }
   }
