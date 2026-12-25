@@ -1,11 +1,10 @@
 {
-  "started_at": "2026-12-24T09:50:23+00:00",
-  "finished_at": "2026-12-24T11:15:47+00:00",
+  "started_at": "2026-12-25T09:53:03+00:00",
+  "finished_at": "2026-12-25T11:52:07+00:00",
   "sources": {
     "gb": {
-      "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv",
-      "rows": 140584
+      "status": "unchanged",
+      "version": "https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv"
     },
     "nl": {
       "status": "unchanged",
@@ -13,7 +12,7 @@
     },
     "dk": {
       "status": "failed",
-      "error": "ConnectTimeout: "
+      "error": "RegisterFormatError: DK register: 'Last updated' date not found"
     },
     "fi": {
       "status": "blocked",
@@ -38,38 +37,37 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 258,
+      "postings": 249,
       "outage": false,
       "errors": []
+    },
+    "rss": {
+      "boards": 56,
+      "ok": 54,
+      "not_found": 0,
+      "failed": 2,
+      "postings": 190,
+      "outage": false,
+      "errors": [
+        "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
+        "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
+      ]
     },
     "successfactors": {
       "boards": 26,
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3496,
+      "postings": 3502,
       "outage": false,
       "errors": []
-    },
-    "rss": {
-      "boards": 56,
-      "ok": 53,
-      "not_found": 0,
-      "failed": 3,
-      "postings": 185,
-      "outage": false,
-      "errors": [
-        "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
-        "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
-        "werkenbij.rug.nl/feed/?post_type=vacature: ConnectTimeout: "
-      ]
     },
     "oracle": {
       "boards": 16,
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 9978,
+      "postings": 9934,
       "outage": false,
       "errors": []
     },
@@ -78,7 +76,7 @@
       "ok": 579,
       "not_found": 3,
       "failed": 0,
-      "postings": 11443,
+      "postings": 11442,
       "outage": false,
       "errors": []
     },
@@ -87,91 +85,91 @@
       "ok": 1648,
       "not_found": 2,
       "failed": 0,
-      "postings": 13182,
+      "postings": 13177,
       "outage": false,
       "errors": []
     },
     "rippling": {
-      "boards": 1986,
+      "boards": 1985,
       "ok": 1984,
-      "not_found": 2,
+      "not_found": 1,
       "failed": 0,
-      "postings": 15689,
+      "postings": 15661,
       "outage": false,
       "errors": []
     },
     "teamtailor": {
-      "boards": 2528,
+      "boards": 2527,
       "ok": 2526,
-      "not_found": 2,
+      "not_found": 1,
       "failed": 0,
-      "postings": 27803,
+      "postings": 27792,
       "outage": false,
       "errors": []
     },
     "lever": {
-      "boards": 1909,
-      "ok": 1888,
+      "boards": 1908,
+      "ok": 1887,
       "not_found": 21,
       "failed": 0,
-      "postings": 54984,
+      "postings": 54415,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3528,
-      "ok": 3521,
-      "not_found": 7,
+      "boards": 3525,
+      "ok": 3512,
+      "not_found": 13,
       "failed": 0,
-      "postings": 56633,
+      "postings": 56572,
       "outage": false,
       "errors": []
     },
     "breezy": {
-      "boards": 3793,
-      "ok": 3784,
-      "not_found": 9,
+      "boards": 3788,
+      "ok": 3781,
+      "not_found": 7,
       "failed": 0,
-      "postings": 33435,
+      "postings": 33470,
       "outage": false,
       "errors": []
     },
     "recruitee": {
-      "boards": 3241,
+      "boards": 3238,
       "ok": 3228,
-      "not_found": 9,
+      "not_found": 6,
       "failed": 4,
-      "postings": 46391,
+      "postings": 46175,
       "outage": false,
       "errors": [
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
-        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
     "greenhouse": {
-      "boards": 5787,
-      "ok": 5764,
-      "not_found": 23,
+      "boards": 5784,
+      "ok": 5762,
+      "not_found": 22,
       "failed": 0,
-      "postings": 134200,
+      "postings": 134043,
       "outage": false,
       "errors": []
     },
     "workable": {
       "boards": 1844,
-      "ok": 550,
-      "not_found": 0,
-      "failed": 1294,
-      "postings": 6871,
-      "outage": true,
+      "ok": 1018,
+      "not_found": 1,
+      "failed": 825,
+      "postings": 19431,
+      "outage": false,
       "errors": [
-        "qcp-group: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/qcp-group?details=true'\nFor more information check: https://developer.mozill",
-        "lifelines-counseling-services: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/lifelines-counseling-services?details=true'\nFor more inf",
-        "abstract-developments: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/abstract-developments?details=true'\nFor more information check: ",
-        "waldo-photos: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/waldo-photos?details=true'\nFor more information check: https://developer.",
-        "blockovate: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/blockovate?details=true'\nFor more information check: https://developer.mozi"
+        "almedia: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/almedia?details=true'\nFor more information check: https://developer.mozilla.or",
+        "harmony-cloud-systems-pte-ltd: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/harmony-cloud-systems-pte-ltd?details=true'\nFor more inf",
+        "smartsourcing: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/smartsourcing?details=true'\nFor more information check: https://develope",
+        "nu-quantum: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/nu-quantum?details=true'\nFor more information check: https://developer.mozi",
+        "harunpehlivantebimtebitagem: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/harunpehlivantebimtebitagem?details=true'\nFor more informa"
       ]
     },
     "smartrecruiters": {
@@ -179,23 +177,23 @@
       "ok": 2817,
       "not_found": 0,
       "failed": 0,
-      "postings": 114737,
+      "postings": 114253,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3516,
-      "ok": 665,
-      "not_found": 16,
-      "failed": 2835,
-      "postings": 67328,
+      "ok": 815,
+      "not_found": 31,
+      "failed": 2670,
+      "postings": 69015,
       "outage": true,
       "errors": [
-        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
+        "bagelbrands.wd504.myworkdayjobs.com/bagelbrands: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bagelbrands.wd504.myworkdayjobs.com/wday/cxs/bagelbrands/bagelbrands/jobs'\nFor m",
         "cambiahealth.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs'\nFor more",
-        "cotality.wd115.myworkdayjobs.com/global: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cotality.wd115.myworkdayjobs.com/wday/cxs/cotality/global/jobs'\nFor more information che",
-        "naic.wd115.myworkdayjobs.com/naic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://naic.wd115.myworkdayjobs.com/wday/cxs/naic/naic/jobs'\nFor more information check: https://deve",
-        "procasemanagement.wd115.myworkdayjobs.com/pcm: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://procasemanagement.wd115.myworkdayjobs.com/wday/cxs/procasemanagement/pcm/jobs'\nFor"
+        "resourceinnovations.wd504.myworkdayjobs.com/ri: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resourceinnovations.wd504.myworkdayjobs.com/wday/cxs/resourceinnovations/ri/job/T",
+        "donaldson.wd115.myworkdayjobs.com/donaldsoncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://donaldson.wd115.myworkdayjobs.com/wday/cxs/donaldson/donaldsoncareers/jobs'\nF",
+        "lilly.wd115.myworkdayjobs.com/lly: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/lly/jobs'\nFor more information check: https://dev"
       ]
     }
   }
