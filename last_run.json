@@ -1,10 +1,11 @@
 {
-  "started_at": "2026-12-28T10:50:46+00:00",
-  "finished_at": "2026-12-28T12:31:12+00:00",
+  "started_at": "2026-12-29T10:25:25+00:00",
+  "finished_at": "2026-12-29T12:11:45+00:00",
   "sources": {
     "gb": {
-      "status": "unchanged",
-      "version": "https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv"
+      "status": "ok",
+      "version": "https://assets.publishing.service.gov.uk/media/6b337333934ae15314df8ded/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-29.csv",
+      "rows": 140557
     },
     "nl": {
       "status": "unchanged",
@@ -37,21 +38,20 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 246,
+      "postings": 239,
       "outage": false,
       "errors": []
     },
     "rss": {
       "boards": 56,
-      "ok": 53,
+      "ok": 54,
       "not_found": 0,
-      "failed": 3,
-      "postings": 160,
+      "failed": 2,
+      "postings": 184,
       "outage": false,
       "errors": [
         "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
-        "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
-        "www.jobs.cam.ac.uk/job/?format=rss: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.jobs.cam.ac.uk/job/?format=rss'\nFor more information check: https://developer.mozilla.o"
+        "jobs.harper-adams.ac.uk/rss/rss.aspx: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
       ]
     },
     "successfactors": {
@@ -59,7 +59,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3464,
+      "postings": 3479,
       "outage": false,
       "errors": []
     },
@@ -68,34 +68,34 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 9725,
+      "postings": 9691,
       "outage": false,
       "errors": []
     },
     "pinpoint": {
-      "boards": 582,
-      "ok": 580,
-      "not_found": 2,
+      "boards": 580,
+      "ok": 579,
+      "not_found": 1,
       "failed": 0,
-      "postings": 11416,
+      "postings": 11372,
       "outage": false,
       "errors": []
     },
     "personio": {
       "boards": 1768,
-      "ok": 1768,
-      "not_found": 0,
+      "ok": 1767,
+      "not_found": 1,
       "failed": 0,
-      "postings": 14394,
+      "postings": 14315,
       "outage": false,
       "errors": []
     },
     "rippling": {
-      "boards": 1984,
+      "boards": 1982,
       "ok": 1982,
-      "not_found": 2,
+      "not_found": 0,
       "failed": 0,
-      "postings": 15639,
+      "postings": 15628,
       "outage": false,
       "errors": []
     },
@@ -104,25 +104,25 @@
       "ok": 2553,
       "not_found": 0,
       "failed": 0,
-      "postings": 27984,
+      "postings": 28058,
       "outage": false,
       "errors": []
     },
     "lever": {
       "boards": 1889,
-      "ok": 1886,
-      "not_found": 3,
+      "ok": 1885,
+      "not_found": 4,
       "failed": 0,
-      "postings": 53696,
+      "postings": 53304,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3635,
-      "ok": 3633,
-      "not_found": 2,
+      "boards": 3634,
+      "ok": 3631,
+      "not_found": 3,
       "failed": 0,
-      "postings": 58947,
+      "postings": 58933,
       "outage": false,
       "errors": []
     },
@@ -131,46 +131,47 @@
       "ok": 3779,
       "not_found": 5,
       "failed": 0,
-      "postings": 33420,
+      "postings": 33331,
       "outage": false,
       "errors": []
     },
     "recruitee": {
-      "boards": 3246,
-      "ok": 3234,
-      "not_found": 8,
-      "failed": 4,
-      "postings": 46452,
+      "boards": 3245,
+      "ok": 3233,
+      "not_found": 7,
+      "failed": 5,
+      "postings": 46370,
       "outage": false,
       "errors": [
         "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
-        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
+        "sportakademiebaumann: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
       ]
     },
     "greenhouse": {
       "boards": 5796,
-      "ok": 5790,
-      "not_found": 6,
+      "ok": 5784,
+      "not_found": 12,
       "failed": 0,
-      "postings": 137403,
+      "postings": 137143,
       "outage": false,
       "errors": []
     },
     "workable": {
       "boards": 1847,
-      "ok": 667,
-      "not_found": 0,
-      "failed": 1180,
-      "postings": 12969,
-      "outage": true,
+      "ok": 984,
+      "not_found": 1,
+      "failed": 862,
+      "postings": 19093,
+      "outage": false,
       "errors": [
-        "walkover: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/walkover?details=true'\nFor more information check: https://developer.mozilla.",
-        "lightelligence: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/lightelligence?details=true'\nFor more information check: https://develo",
-        "blue-raster: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/blue-raster?details=true'\nFor more information check: https://developer.mo",
-        "acadaca: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/acadaca?details=true'\nFor more information check: https://developer.mozilla.or",
-        "qualitest-1: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/qualitest-1?details=true'\nFor more information check: https://developer.mo"
+        "incommunities: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/incommunities?details=true'\nFor more information check: https://develope",
+        "amgadization: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/amgadization?details=true'\nFor more information check: https://developer.",
+        "tactic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/tactic?details=true'\nFor more information check: https://developer.mozilla.org/",
+        "indeavor: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/indeavor?details=true'\nFor more information check: https://developer.mozilla.",
+        "orderyoyo: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/orderyoyo?details=true'\nFor more information check: https://developer.mozill"
       ]
     },
     "smartrecruiters": {
@@ -178,23 +179,23 @@
       "ok": 2905,
       "not_found": 0,
       "failed": 0,
-      "postings": 115547,
+      "postings": 115360,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3527,
-      "ok": 722,
-      "not_found": 16,
-      "failed": 2789,
-      "postings": 68017,
+      "ok": 850,
+      "not_found": 29,
+      "failed": 2648,
+      "postings": 67667,
       "outage": true,
       "errors": [
-        "wilsonbank.wd504.myworkdayjobs.com/wbt_external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://wilsonbank.wd504.myworkdayjobs.com/wday/cxs/wilsonbank/wbt_external/jobs'\nFor mo",
-        "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
-        "southland.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://southland.wd504.myworkdayjobs.com/wday/cxs/southland/external/jobs'\nFor more informat",
-        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/job/Sunnyvale-CA/Comme",
-        "schreiberfoods.wd115.myworkdayjobs.com/schreiber_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schreiberfoods.wd115.myworkdayjobs.com/wday/cxs/schreiberfoods/schreibe"
+        "resourceinnovations.wd504.myworkdayjobs.com/ri: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resourceinnovations.wd504.myworkdayjobs.com/wday/cxs/resourceinnovations/ri/jobs'",
+        "lilly.wd115.myworkdayjobs.com/lly: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/lly/jobs'\nFor more information check: https://dev",
+        "schoolsfirstfcu.wd115.myworkdayjobs.com/careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schoolsfirstfcu.wd115.myworkdayjobs.com/wday/cxs/schoolsfirstfcu/careers/jobs'\nF",
+        "enhsa.wd115.myworkdayjobs.com/duet1: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://enhsa.wd115.myworkdayjobs.com/wday/cxs/enhsa/duet1/jobs'\nFor more information check: https:/",
+        "openlane.wd115.myworkdayjobs.com/openlane_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openlane_careers/jobs'\nFor "
       ]
     }
   }
