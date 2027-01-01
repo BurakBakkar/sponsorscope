@@ -1,11 +1,10 @@
 {
-  "started_at": "2026-12-31T10:11:17+00:00",
-  "finished_at": "2026-12-31T11:28:48+00:00",
+  "started_at": "2027-01-01T10:41:27+00:00",
+  "finished_at": "2027-01-01T12:31:32+00:00",
   "sources": {
     "gb": {
-      "status": "ok",
-      "version": "https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv",
-      "rows": 140383
+      "status": "unchanged",
+      "version": "https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv"
     },
     "nl": {
       "status": "unchanged",
@@ -28,8 +27,8 @@
       "version": "https://open.canada.ca/data/dataset/90fed587-1364-4f33-a9ee-208181dc0b97/resource/2b94f80d-fa27-4d2e-9b90-6f67fe69bf50/download/tfwp_2026q2_pos_en.xlsx"
     },
     "ie": {
-      "status": "unchanged",
-      "version": "https://enterprise.gov.ie/en/publications/publication-files/permits-issued-to-companies-2025.xlsx#e44867719bd3bf9a"
+      "status": "failed",
+      "error": "RegisterFormatError: IE permits: unexpected header ['Employer Name', 'Permits Issued Jan']…"
     }
   },
   "ats": {
@@ -38,7 +37,7 @@
       "ok": 1,
       "not_found": 0,
       "failed": 0,
-      "postings": 239,
+      "postings": 232,
       "outage": false,
       "errors": []
     },
@@ -47,7 +46,7 @@
       "ok": 54,
       "not_found": 0,
       "failed": 2,
-      "postings": 184,
+      "postings": 171,
       "outage": false,
       "errors": [
         "jobs.worcester.ac.uk/rss/rss.aspx: ParseError: undefined entity: line 16, column 0",
@@ -59,7 +58,7 @@
       "ok": 26,
       "not_found": 0,
       "failed": 0,
-      "postings": 3499,
+      "postings": 3262,
       "outage": false,
       "errors": []
     },
@@ -68,110 +67,112 @@
       "ok": 16,
       "not_found": 0,
       "failed": 0,
-      "postings": 9440,
+      "postings": 9383,
       "outage": false,
       "errors": []
     },
     "pinpoint": {
-      "boards": 580,
+      "boards": 579,
       "ok": 579,
-      "not_found": 1,
+      "not_found": 0,
       "failed": 0,
-      "postings": 11324,
+      "postings": 11183,
       "outage": false,
       "errors": []
     },
     "personio": {
-      "boards": 1768,
-      "ok": 1766,
-      "not_found": 2,
+      "boards": 1767,
+      "ok": 1764,
+      "not_found": 3,
       "failed": 0,
-      "postings": 14341,
+      "postings": 14328,
       "outage": false,
       "errors": []
     },
     "rippling": {
       "boards": 1982,
-      "ok": 1968,
-      "not_found": 14,
+      "ok": 1955,
+      "not_found": 27,
       "failed": 0,
-      "postings": 15385,
+      "postings": 15368,
       "outage": false,
       "errors": []
     },
     "lever": {
-      "boards": 1886,
-      "ok": 1871,
-      "not_found": 15,
+      "boards": 1885,
+      "ok": 1869,
+      "not_found": 16,
       "failed": 0,
-      "postings": 52519,
+      "postings": 52330,
       "outage": false,
       "errors": []
     },
     "teamtailor": {
       "boards": 2553,
-      "ok": 2546,
-      "not_found": 7,
+      "ok": 2540,
+      "not_found": 13,
       "failed": 0,
-      "postings": 28011,
+      "postings": 27697,
       "outage": false,
       "errors": []
     },
     "ashby": {
-      "boards": 3633,
-      "ok": 3625,
-      "not_found": 8,
+      "boards": 3631,
+      "ok": 3620,
+      "not_found": 11,
       "failed": 0,
-      "postings": 58895,
+      "postings": 58810,
       "outage": false,
       "errors": []
     },
+    "recruitee": {
+      "boards": 3238,
+      "ok": 3223,
+      "not_found": 9,
+      "failed": 6,
+      "postings": 45850,
+      "outage": false,
+      "errors": [
+        "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "dpgmedia: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "kampfsporttrainer: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)",
+        "bbkampfsport: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
+      ]
+    },
     "breezy": {
       "boards": 3779,
-      "ok": 3770,
-      "not_found": 8,
+      "ok": 3768,
+      "not_found": 10,
       "failed": 1,
-      "postings": 33099,
+      "postings": 32999,
       "outage": false,
       "errors": [
         "plan-left-llc: AttributeError: 'str' object has no attribute 'get'"
       ]
     },
-    "recruitee": {
-      "boards": 3238,
-      "ok": 3229,
-      "not_found": 6,
-      "failed": 3,
-      "postings": 46265,
-      "outage": false,
-      "errors": [
-        "interactive: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "blog: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "eetechnik: RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)"
-      ]
-    },
     "greenhouse": {
-      "boards": 5791,
-      "ok": 5757,
-      "not_found": 34,
+      "boards": 5784,
+      "ok": 5745,
+      "not_found": 39,
       "failed": 0,
-      "postings": 137128,
+      "postings": 137011,
       "outage": false,
       "errors": []
     },
     "workable": {
       "boards": 1845,
-      "ok": 650,
+      "ok": 693,
       "not_found": 0,
-      "failed": 1195,
-      "postings": 12636,
+      "failed": 1152,
+      "postings": 15087,
       "outage": true,
       "errors": [
-        "abercrombie-and-kent-1: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/abercrombie-and-kent-1?details=true'\nFor more information check",
-        "10xerp: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/10xerp?details=true'\nFor more information check: https://developer.mozilla.org/",
-        "arts-alliance-illinois: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/arts-alliance-illinois?details=true'\nFor more information check",
-        "klara-1: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/klara-1?details=true'\nFor more information check: https://developer.mozilla.or",
-        "vulcan: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/vulcan?details=true'\nFor more information check: https://developer.mozilla.org/"
+        "great-detail: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/great-detail?details=true'\nFor more information check: https://developer.",
+        "greater-baltimore-committee: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/greater-baltimore-committee?details=true'\nFor more informa",
+        "new-tales: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/new-tales?details=true'\nFor more information check: https://developer.mozill",
+        "new-flyer: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/new-flyer?details=true'\nFor more information check: https://developer.mozill",
+        "skroutz: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v1/widget/accounts/skroutz?details=true'\nFor more information check: https://developer.mozilla.or"
       ]
     },
     "smartrecruiters": {
@@ -179,23 +180,23 @@
       "ok": 2905,
       "not_found": 0,
       "failed": 0,
-      "postings": 114956,
+      "postings": 114459,
       "outage": false,
       "errors": []
     },
     "workday": {
       "boards": 3527,
-      "ok": 752,
-      "not_found": 14,
-      "failed": 2761,
-      "postings": 66546,
+      "ok": 678,
+      "not_found": 21,
+      "failed": 2828,
+      "postings": 65668,
       "outage": true,
       "errors": [
+        "southland.wd504.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://southland.wd504.myworkdayjobs.com/wday/cxs/southland/external/jobs'\nFor more informat",
+        "carbon.wd504.myworkdayjobs.com/carboncareers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carbon.wd504.myworkdayjobs.com/wday/cxs/carbon/carboncareers/jobs'\nFor more informa",
+        "jasperholdings.wd504.myworkdayjobs.com/dieselusa_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jasperholdings.wd504.myworkdayjobs.com/wday/cxs/jasperholdings/dieselus",
         "ivcinc.wd504.myworkdayjobs.com/ivc_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ivcinc.wd504.myworkdayjobs.com/wday/cxs/ivcinc/ivc_careers/jobs'\nFor more information",
-        "wilsonbank.wd504.myworkdayjobs.com/wbt_external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://wilsonbank.wd504.myworkdayjobs.com/wday/cxs/wilsonbank/wbt_external/jobs'\nFor mo",
-        "openlane.wd115.myworkdayjobs.com/openlane_careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openlane_careers/jobs'\nFor ",
-        "schoolsfirstfcu.wd115.myworkdayjobs.com/careers: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://schoolsfirstfcu.wd115.myworkdayjobs.com/wday/cxs/schoolsfirstfcu/careers/jobs'\nF",
-        "bamfhealth.wd115.myworkdayjobs.com/external: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bamfhealth.wd115.myworkdayjobs.com/wday/cxs/bamfhealth/external/jobs'\nFor more infor"
+        "resourceinnovations.wd504.myworkdayjobs.com/ri: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resourceinnovations.wd504.myworkdayjobs.com/wday/cxs/resourceinnovations/ri/jobs'"
       ]
     }
   }
